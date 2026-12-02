@@ -469,13 +469,13 @@ footer.dashboard-footer{
   <div class="tab-panel" id="panel-HOMEOWNERS"></div>
 
   <footer class="dashboard-footer">
-    Data as of Nov 4, 2026 · Covers January–October 2026 (select month above) · Meta pulled via Ads Manager (act 1057546444579572) · Adobe pulled via Content Performance Dashboard (Analysis Workspace) · RollWorks pulled via AdRoll ABM Campaigns &amp; Playbooks (advertisable MQIH2GT23FAYXPRQCYQCDZ) · Google Ads pulled via Google Ads UI · LinkedIn pulled via Campaign Manager (account 510706416, DBS 2026 campaign group — HEATINS &amp; HVRINS ad sets only)
+    Data as of Dec 2, 2026 · Covers January–November 2026 (select month above) · Meta pulled via Ads Manager (act 1057546444579572) · Adobe pulled via Content Performance Dashboard (Analysis Workspace) · RollWorks pulled via AdRoll ABM Campaigns &amp; Playbooks (advertisable MQIH2GT23FAYXPRQCYQCDZ) · Google Ads pulled via Google Ads UI · LinkedIn pulled via Campaign Manager (account 510706416, DBS 2026 campaign group — HEATINS &amp; HVRINS ad sets only)
   </footer>
 </div>
 
 <script>
 /* ==================== EMBEDDED DATA ==================== */
-const MONTH_KEYS = ["2026-01","2026-02","2026-03","2026-04","2026-05","2026-06","2026-07","2026-08","2026-09","2026-10"];
+const MONTH_KEYS = ["2026-01","2026-02","2026-03","2026-04","2026-05","2026-06","2026-07","2026-08","2026-09","2026-10","2026-11"];
 const MONTH_META = {
   "2026-01": { short: "Jan 2026", period: "January 1 – 31, 2026" },
   "2026-02": { short: "Feb 2026", period: "February 1 – 28, 2026" },
@@ -486,9 +486,10 @@ const MONTH_META = {
   "2026-07": { short: "Jul 2026", period: "July 1 – 31, 2026" },
   "2026-08": { short: "Aug 2026", period: "August 1 – 31, 2026" },
   "2026-09": { short: "Sep 2026", period: "September 1 – 30, 2026" },
-  "2026-10": { short: "Oct 2026", period: "October 1 – 31, 2026" }
+  "2026-10": { short: "Oct 2026", period: "October 1 – 31, 2026" },
+  "2026-11": { short: "Nov 2026", period: "November 1 – 30, 2026" }
 };
-const DEFAULT_MONTH_KEY = "2026-10";
+const DEFAULT_MONTH_KEY = "2026-11";
 let PERIOD;
 let CURRENT_MONTH_KEY;
 /* Summary-tab-only view controls — independent of the month selector above, which still drives the campaign tabs */
@@ -4422,6 +4423,776 @@ DATA_BY_MONTH["2026-10"] = {
   }
  }
 };
+DATA_BY_MONTH["2026-11"] = {
+ "BOOSTING": {
+  "label": "Pressure Boosting",
+  "accutics": "BOOSTING (DBSBOOSTINS)",
+  "markets": {
+   "USA": {
+    "ran": false,
+    "meta": {
+     "spend": 0,
+     "impressions": 0,
+     "clicksAll": 0,
+     "ctrAll": 0,
+     "cpcAll": 0
+    },
+    "adobe": {
+     "pending": true
+    },
+    "rollworks": {
+     "pending": true
+    },
+    "googleAds": {
+     "pending": true
+    },
+    "reason": "The Boosting campaign ended before November 2026 and did not run this month (assumed still off; to be confirmed by Zach)."
+   },
+   "CA": {
+    "ran": false,
+    "meta": {
+     "spend": 0,
+     "impressions": 0,
+     "clicksAll": 0,
+     "ctrAll": 0,
+     "cpcAll": 0
+    },
+    "adobe": {
+     "pending": true
+    },
+    "rollworks": {
+     "pending": true
+    },
+    "googleAds": {
+     "pending": true
+    },
+    "reason": "The Boosting campaign ended before November 2026 and did not run this month (assumed still off; to be confirmed by Zach)."
+   }
+  }
+ },
+ "HVRINS": {
+  "label": "Hot Water Recirculation",
+  "accutics": "HVRINS (DBSHVRINS)",
+  "markets": {
+   "USA": {
+    "ran": true,
+    "meta": {
+     "spend": 587.78,
+     "impressions": 217235,
+     "clicksAll": 586,
+     "ctrAll": 0.27,
+     "cpcAll": 1.0,
+     "reach": 111923,
+     "frequency": 1.94,
+     "cpm": 2.71,
+     "linkClicks": 343,
+     "linkCtr": 0.16,
+     "costPerLinkClick": 1.71,
+     "landingPageViews": 184,
+     "postEngagement": 371
+    },
+    "adobe": {
+     "visits": 4638,
+     "newVisitsPct": 38,
+     "uniqueVisitors": 2548,
+     "pvPerVisit": 1.64,
+     "bounceRate": 15.85,
+     "totalEngagePI": 2110,
+     "engagesPerVisit": 0.45,
+     "lastTouch": [
+      {
+       "source": "Google search",
+       "visits": 3940,
+       "newPct": 30,
+       "uv": 1931,
+       "pv": 1.93,
+       "bounce": 7.47,
+       "engagePI": 2099,
+       "epv": 0.53
+      },
+      {
+       "source": "Display Networks",
+       "visits": 474,
+       "newPct": 70,
+       "uv": 399,
+       "pv": 0.01,
+       "bounce": 50.0,
+       "engagePI": 10,
+       "epv": 0.02
+      },
+      {
+       "source": "Facebook/Instagram",
+       "visits": 224,
+       "newPct": 100,
+       "uv": 223,
+       "pv": 0,
+       "bounce": 91.96,
+       "engagePI": 1,
+       "epv": 0
+      },
+      {
+       "source": "LinkedIn",
+       "visits": 1,
+       "newPct": 100,
+       "uv": 1,
+       "pv": 0,
+       "bounce": 0,
+       "engagePI": 0,
+       "epv": 0
+      }
+     ],
+     "engagePITotal": {
+      "visits": 4638,
+      "video50": 57,
+      "downloads": 749,
+      "training": 35,
+      "formSubmits": 23,
+      "productSelection": 1231,
+      "marketingPermissions": 1,
+      "myGrundfos": 13,
+      "configs": 1,
+      "totalEngage": 2110,
+      "epv": 0.45,
+      "ecommerceLeads": 34
+     },
+     "engagePIBySource": [
+      {
+       "source": "Google search",
+       "visits": 3940,
+       "video50": 55,
+       "downloads": 742,
+       "training": 33,
+       "formSubmits": 23,
+       "productSelection": 1231,
+       "marketingPermissions": 1,
+       "myGrundfos": 13,
+       "configs": 1,
+       "totalEngage": 2099,
+       "epv": 0.53,
+       "ecommerceLeads": 33
+      },
+      {
+       "source": "Display Networks",
+       "visits": 474,
+       "video50": 2,
+       "downloads": 6,
+       "training": 2,
+       "formSubmits": 0,
+       "productSelection": 0,
+       "marketingPermissions": 0,
+       "myGrundfos": 0,
+       "configs": 0,
+       "totalEngage": 10,
+       "epv": 0.02,
+       "ecommerceLeads": 0
+      },
+      {
+       "source": "Facebook/Instagram",
+       "visits": 224,
+       "video50": 0,
+       "downloads": 1,
+       "training": 0,
+       "formSubmits": 0,
+       "productSelection": 0,
+       "marketingPermissions": 0,
+       "myGrundfos": 0,
+       "configs": 0,
+       "totalEngage": 1,
+       "epv": 0,
+       "ecommerceLeads": 1
+      },
+      {
+       "source": "LinkedIn",
+       "visits": 1,
+       "video50": 0,
+       "downloads": 0,
+       "training": 0,
+       "formSubmits": 0,
+       "productSelection": 0,
+       "marketingPermissions": 0,
+       "myGrundfos": 0,
+       "configs": 0,
+       "totalEngage": 0,
+       "epv": 0,
+       "ecommerceLeads": 0
+      }
+     ]
+    },
+    "rollworks": {
+     "spend": 4753.66,
+     "impressions": 418148,
+     "clicks": 711,
+     "ctr": 0.17,
+     "cpc": 6.69,
+     "conversions": 264,
+     "breakdown": [
+      {
+       "type": "Website Retargeting",
+       "campaign": "HVRINS-DBDHWR_GPU_AMERICAS_AWARE_EST-4541-RT",
+       "status": "Running",
+       "spend": 952.25,
+       "impressions": 44504,
+       "clicks": 24,
+       "conversions": 43,
+       "ctr": 0.054,
+       "cpc": 39.68
+      },
+      {
+       "type": "Account Targeting",
+       "campaign": "HVRINS-DBDHWR_GPU_AMERICAS_AWARE_EST-4541",
+       "status": "Running",
+       "spend": 3801.41,
+       "impressions": 373644,
+       "clicks": 687,
+       "conversions": 221,
+       "ctr": 0.184,
+       "cpc": 5.53
+      }
+     ]
+    },
+    "googleAds": {
+     "campaign": "2026_DBS_DBSHVRINS_W01-49_GOOGLE_GPU_AMERICAS_AWARE_KAZOO_EST-4541-GPU",
+     "status": "Running",
+     "spend": 1096.85,
+     "impressions": 15909,
+     "clicks": 2057,
+     "ctr": 12.93,
+     "cpc": 0.53,
+     "cpm": 68.95,
+     "conversions": 16803.64,
+     "convRate": 816.9,
+     "costPerConv": 0.07,
+     "searchImprShare": 14.84
+    },
+    "linkedin": {
+     "spend": 0,
+     "impressions": 0,
+     "clicks": 0
+    }
+   },
+   "CA": {
+    "ran": true,
+    "meta": {
+     "spend": 60.47,
+     "impressions": 36975,
+     "clicksAll": 66,
+     "ctrAll": 0.178,
+     "cpcAll": 0.92,
+     "reach": 34682,
+     "frequency": 1.07,
+     "cpm": 1.64,
+     "linkClicks": 52,
+     "linkCtr": 0.14,
+     "costPerLinkClick": 1.16,
+     "landingPageViews": 31,
+     "postEngagement": 177
+    },
+    "adobe": {
+     "visits": 1754,
+     "newVisitsPct": 33,
+     "uniqueVisitors": 962,
+     "pvPerVisit": 0.94,
+     "bounceRate": 18.02,
+     "totalEngagePI": 675,
+     "engagesPerVisit": 0.38,
+     "lastTouch": [
+      {
+       "source": "Google search",
+       "visits": 1536,
+       "newPct": 28,
+       "uv": 799,
+       "pv": 1.08,
+       "bounce": 9.97,
+       "engagePI": 674,
+       "epv": 0.44
+      },
+      {
+       "source": "Display Networks",
+       "visits": 175,
+       "newPct": 61,
+       "uv": 120,
+       "pv": 0,
+       "bounce": 69.14,
+       "engagePI": 1,
+       "epv": 0.01
+      },
+      {
+       "source": "Facebook/Instagram",
+       "visits": 43,
+       "newPct": 100,
+       "uv": 43,
+       "pv": 0,
+       "bounce": 97.67,
+       "engagePI": 0,
+       "epv": 0
+      }
+     ],
+     "engagePITotal": {
+      "visits": 1754,
+      "video50": 22,
+      "downloads": 236,
+      "training": 8,
+      "formSubmits": 8,
+      "productSelection": 399,
+      "marketingPermissions": 2,
+      "myGrundfos": 0,
+      "configs": 0,
+      "totalEngage": 675,
+      "epv": 0.38,
+      "ecommerceLeads": 0
+     },
+     "engagePIBySource": [
+      {
+       "source": "Google search",
+       "visits": 1536,
+       "video50": 21,
+       "downloads": 236,
+       "training": 8,
+       "formSubmits": 8,
+       "productSelection": 399,
+       "marketingPermissions": 2,
+       "myGrundfos": 0,
+       "configs": 0,
+       "totalEngage": 674,
+       "epv": 0.44,
+       "ecommerceLeads": 0
+      },
+      {
+       "source": "Display Networks",
+       "visits": 175,
+       "video50": 1,
+       "downloads": 0,
+       "training": 0,
+       "formSubmits": 0,
+       "productSelection": 0,
+       "marketingPermissions": 0,
+       "myGrundfos": 0,
+       "configs": 0,
+       "totalEngage": 1,
+       "epv": 0.01,
+       "ecommerceLeads": 0
+      },
+      {
+       "source": "Facebook/Instagram",
+       "visits": 43,
+       "video50": 0,
+       "downloads": 0,
+       "training": 0,
+       "formSubmits": 0,
+       "productSelection": 0,
+       "marketingPermissions": 0,
+       "myGrundfos": 0,
+       "configs": 0,
+       "totalEngage": 0,
+       "epv": 0,
+       "ecommerceLeads": 0
+      }
+     ]
+    },
+    "rollworks": {
+     "spend": 1616.91,
+     "impressions": 160276,
+     "clicks": 222,
+     "ctr": 0.139,
+     "cpc": 7.28,
+     "conversions": 76,
+     "breakdown": [
+      {
+       "type": "Website Retargeting",
+       "campaign": "HVRINS-DBDHWR_GCA_AMERICAS_AWARE_EST-4540-RT",
+       "status": "Running",
+       "spend": 321.87,
+       "impressions": 16766,
+       "clicks": 11,
+       "conversions": 49,
+       "ctr": 0.066,
+       "cpc": 29.26
+      },
+      {
+       "type": "Account Targeting",
+       "campaign": "HVRINS-DBDHWR_GCA_AMERICAS_AWARE_EST-4540",
+       "status": "Running",
+       "spend": 1295.04,
+       "impressions": 143510,
+       "clicks": 211,
+       "conversions": 27,
+       "ctr": 0.147,
+       "cpc": 6.14
+      }
+     ]
+    },
+    "googleAds": {
+     "campaign": "2026_DBS_DBSHVRINS_W01-49_GOOGLE_GCA_AMERICAS_AWARE_KAZOO_EST-4540-GCA",
+     "status": "Running",
+     "spend": 443.37,
+     "impressions": 7705,
+     "clicks": 1096,
+     "ctr": 14.22,
+     "cpc": 0.4,
+     "cpm": 57.54,
+     "conversions": 8865.02,
+     "convRate": 808.85,
+     "costPerConv": 0.05,
+     "searchImprShare": 19.74
+    },
+    "linkedin": {
+     "spend": 0,
+     "impressions": 0,
+     "clicks": 0
+    }
+   }
+  }
+ },
+ "HEATINS": {
+  "label": "HVAC",
+  "accutics": "HEATINS (DBSHEATINS)",
+  "markets": {
+   "USA": {
+    "ran": true,
+    "meta": {
+     "spend": 1247.43,
+     "impressions": 372781,
+     "clicksAll": 831,
+     "ctrAll": 0.223,
+     "cpcAll": 1.5,
+     "reach": 91371,
+     "frequency": 4.08,
+     "cpm": 3.35,
+     "linkClicks": 613,
+     "linkCtr": 0.16,
+     "costPerLinkClick": 2.03,
+     "landingPageViews": 419,
+     "postEngagement": 631
+    },
+    "adobe": {
+     "visits": 5383,
+     "newVisitsPct": 38,
+     "uniqueVisitors": 2937,
+     "pvPerVisit": 2.99,
+     "bounceRate": 20.32,
+     "totalEngagePI": 2651,
+     "engagesPerVisit": 0.49,
+     "lastTouch": [
+      {
+       "source": "Google search",
+       "visits": 4016,
+       "newPct": 23,
+       "uv": 1755,
+       "pv": 4.01,
+       "bounce": 5.69,
+       "engagePI": 2649,
+       "epv": 0.66
+      },
+      {
+       "source": "Display Networks",
+       "visits": 895,
+       "newPct": 74,
+       "uv": 712,
+       "pv": 0.01,
+       "bounce": 46.93,
+       "engagePI": 2,
+       "epv": 0
+      },
+      {
+       "source": "Facebook/Instagram",
+       "visits": 472,
+       "newPct": 99,
+       "uv": 470,
+       "pv": 0,
+       "bounce": 94.49,
+       "engagePI": 0,
+       "epv": 0
+      }
+     ],
+     "engagePITotal": {
+      "visits": 5383,
+      "video50": 42,
+      "downloads": 886,
+      "training": 62,
+      "formSubmits": 51,
+      "productSelection": 1583,
+      "marketingPermissions": 17,
+      "myGrundfos": 8,
+      "configs": 2,
+      "totalEngage": 2651,
+      "epv": 0.49,
+      "ecommerceLeads": 19
+     },
+     "engagePIBySource": [
+      {
+       "source": "Google search",
+       "visits": 4016,
+       "video50": 42,
+       "downloads": 885,
+       "training": 62,
+       "formSubmits": 50,
+       "productSelection": 1583,
+       "marketingPermissions": 17,
+       "myGrundfos": 8,
+       "configs": 2,
+       "totalEngage": 2649,
+       "epv": 0.66,
+       "ecommerceLeads": 19
+      },
+      {
+       "source": "Display Networks",
+       "visits": 895,
+       "video50": 0,
+       "downloads": 1,
+       "training": 0,
+       "formSubmits": 1,
+       "productSelection": 0,
+       "marketingPermissions": 0,
+       "myGrundfos": 0,
+       "configs": 0,
+       "totalEngage": 2,
+       "epv": 0,
+       "ecommerceLeads": 0
+      },
+      {
+       "source": "Facebook/Instagram",
+       "visits": 472,
+       "video50": 0,
+       "downloads": 0,
+       "training": 0,
+       "formSubmits": 0,
+       "productSelection": 0,
+       "marketingPermissions": 0,
+       "myGrundfos": 0,
+       "configs": 0,
+       "totalEngage": 0,
+       "epv": 0,
+       "ecommerceLeads": 0
+      }
+     ]
+    },
+    "rollworks": {
+     "spend": 5268.57,
+     "impressions": 350373,
+     "clicks": 1170,
+     "ctr": 0.334,
+     "cpc": 4.5,
+     "conversions": 192,
+     "breakdown": [
+      {
+       "type": "Website Retargeting",
+       "campaign": "HEATINS-DBDH_GPU_AMERICAS_AWARE_EST-4539-RE",
+       "status": "Running",
+       "spend": 1051.92,
+       "impressions": 30949,
+       "clicks": 28,
+       "conversions": 80,
+       "ctr": 0.09,
+       "cpc": 37.57
+      },
+      {
+       "type": "Account Targeting",
+       "campaign": "HEATINS-DBDH_GPU_AMERICAS_AWARE_EST-4539",
+       "status": "Running",
+       "spend": 4216.65,
+       "impressions": 319424,
+       "clicks": 1142,
+       "conversions": 112,
+       "ctr": 0.358,
+       "cpc": 3.69
+      }
+     ]
+    },
+    "googleAds": {
+     "campaign": "2026_DBS_DBSHEATINS_W01-53_GOOGLE_GPU_AMERICAS_AWARE_KAZOO_EST-4539-GPU",
+     "status": "Running",
+     "spend": 1238.67,
+     "impressions": 10951,
+     "clicks": 2020,
+     "ctr": 18.45,
+     "cpc": 0.61,
+     "cpm": 113.11,
+     "conversions": 22240.9,
+     "convRate": 1101.03,
+     "costPerConv": 0.06,
+     "searchImprShare": 13.62
+    },
+    "linkedin": {
+     "spend": 0,
+     "impressions": 0,
+     "clicks": 0
+    }
+   },
+   "CA": {
+    "ran": true,
+    "meta": {
+     "spend": 790.49,
+     "impressions": 199369,
+     "clicksAll": 668,
+     "ctrAll": 0.335,
+     "cpcAll": 1.18,
+     "reach": 20447,
+     "frequency": 9.75,
+     "cpm": 3.96,
+     "linkClicks": 494,
+     "linkCtr": 0.25,
+     "costPerLinkClick": 1.6,
+     "landingPageViews": 294,
+     "postEngagement": 532
+    },
+    "adobe": {
+     "visits": 2720,
+     "newVisitsPct": 33,
+     "uniqueVisitors": 1357,
+     "pvPerVisit": 1.68,
+     "bounceRate": 25.44,
+     "totalEngagePI": 1312,
+     "engagesPerVisit": 0.48,
+     "lastTouch": [
+      {
+       "source": "Google search",
+       "visits": 2137,
+       "newPct": 19,
+       "uv": 839,
+       "pv": 2.13,
+       "bounce": 8.32,
+       "engagePI": 1312,
+       "epv": 0.61
+      },
+      {
+       "source": "Facebook/Instagram",
+       "visits": 322,
+       "newPct": 97,
+       "uv": 320,
+       "pv": 0,
+       "bounce": 95.65,
+       "engagePI": 0,
+       "epv": 0
+      },
+      {
+       "source": "Display Networks",
+       "visits": 261,
+       "newPct": 70,
+       "uv": 199,
+       "pv": 0,
+       "bounce": 79.31,
+       "engagePI": 0,
+       "epv": 0
+      }
+     ],
+     "engagePITotal": {
+      "visits": 2720,
+      "video50": 13,
+      "downloads": 351,
+      "training": 5,
+      "formSubmits": 24,
+      "productSelection": 895,
+      "marketingPermissions": 17,
+      "myGrundfos": 2,
+      "configs": 5,
+      "totalEngage": 1312,
+      "epv": 0.48,
+      "ecommerceLeads": 0
+     },
+     "engagePIBySource": [
+      {
+       "source": "Google search",
+       "visits": 2137,
+       "video50": 13,
+       "downloads": 351,
+       "training": 5,
+       "formSubmits": 24,
+       "productSelection": 895,
+       "marketingPermissions": 17,
+       "myGrundfos": 2,
+       "configs": 5,
+       "totalEngage": 1312,
+       "epv": 0.61,
+       "ecommerceLeads": 0
+      },
+      {
+       "source": "Facebook/Instagram",
+       "visits": 322,
+       "video50": 0,
+       "downloads": 0,
+       "training": 0,
+       "formSubmits": 0,
+       "productSelection": 0,
+       "marketingPermissions": 0,
+       "myGrundfos": 0,
+       "configs": 0,
+       "totalEngage": 0,
+       "epv": 0,
+       "ecommerceLeads": 0
+      },
+      {
+       "source": "Display Networks",
+       "visits": 261,
+       "video50": 0,
+       "downloads": 0,
+       "training": 0,
+       "formSubmits": 0,
+       "productSelection": 0,
+       "marketingPermissions": 0,
+       "myGrundfos": 0,
+       "configs": 0,
+       "totalEngage": 0,
+       "epv": 0,
+       "ecommerceLeads": 0
+      }
+     ]
+    },
+    "rollworks": {
+     "spend": 1895.65,
+     "impressions": 182772,
+     "clicks": 252,
+     "ctr": 0.138,
+     "cpc": 7.52,
+     "conversions": 53,
+     "breakdown": [
+      {
+       "type": "Website Retargeting",
+       "campaign": "HEATINS-DBDH_GCA_AMERICAS_AWARE_EST-4538-RE",
+       "status": "Running",
+       "spend": 378.47,
+       "impressions": 18669,
+       "clicks": 8,
+       "conversions": 43,
+       "ctr": 0.043,
+       "cpc": 47.31
+      },
+      {
+       "type": "Account Targeting",
+       "campaign": "HEATINS-DBDH_GCA_AMERICAS_AWARE_EST-4538",
+       "status": "Running",
+       "spend": 1517.18,
+       "impressions": 164103,
+       "clicks": 244,
+       "conversions": 10,
+       "ctr": 0.149,
+       "cpc": 6.22
+      }
+     ]
+    },
+    "googleAds": {
+     "campaign": "2026_DBS_DBSHEATINS_W01-53_GOOGLE_GCA_AMERICAS_AWARE_KAZOO_EST-4538-GCA",
+     "status": "Running",
+     "spend": 574.2,
+     "impressions": 7032,
+     "clicks": 1246,
+     "ctr": 17.72,
+     "cpc": 0.46,
+     "cpm": 81.66,
+     "conversions": 12373.14,
+     "convRate": 993.03,
+     "costPerConv": 0.05,
+     "searchImprShare": 15.59
+    },
+    "linkedin": {
+     "spend": 0,
+     "impressions": 0,
+     "clicks": 0
+    }
+   }
+  }
+ }
+};
+
 const META_EXTRA = {
  "2026-08": {
   "HVRINS": {
@@ -4811,6 +5582,7 @@ const GOOGLE_BOOST_CAMPAIGN = {USA:"2026_DBS_DBSBOOSTINS-DBDWPB_W01-36_GOOGLE_GP
 const GOOGLE_CONV_ACTIONS = ["All Form Fill TY Pages", "All Button Click Downloads", "Form Submit", "Marketing Permissions", "File Download", "GPC Successful Interactions", "Ecademy Successful Interactions", "Time on page 30 sec", "Video 50% view on webpage", "Scroll depth 50%", "Grundfos GO \u2013 Pump Tool (Android) installs", "Exit link clicked", "Video watch time 10 sec", "Video watch time 30 sec"];
 const GOOGLE_CONV_BY_ACTION = {"2026-01": {"HVRINS": {"USA": [4, 23.04, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0], "CA": [0, 9.05, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "HEATINS": {"USA": [3.58, 43.35, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0], "CA": [0, 3.34, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "BOOSTING": {"USA": [0, 23.36, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "CA": [2, 7.04, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}}, "2026-02": {"HVRINS": {"USA": [73.65, 828.67, 0, 0, 0, 0, 0, 0, 0, 0, 10, 0, 0, 0], "CA": [17.07, 337.56, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0]}, "HEATINS": {"USA": [53.92, 672.46, 0, 0, 0, 0, 0, 0, 0, 0, 10, 0, 0, 0], "CA": [16.83, 222.87, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]}, "BOOSTING": {"USA": [51.87, 703.56, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0], "CA": [10.62, 198.32, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]}}, "2026-03": {"HVRINS": {"USA": [56.72, 846.22, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0], "CA": [18.92, 420.26, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0]}, "HEATINS": {"USA": [61.1, 728.72, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0], "CA": [17.77, 193.53, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0]}, "BOOSTING": {"USA": [70.19, 838.39, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0], "CA": [22.36, 202.48, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0]}}, "2026-04": {"HVRINS": {"USA": [63.75, 777.54, 0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 0, 0], "CA": [12.5, 361.95, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0]}, "HEATINS": {"USA": [53.81, 333.75, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0], "CA": [24.96, 296.21, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0]}, "BOOSTING": {"USA": [64.26, 789.69, 0, 0, 0, 0, 0, 0, 0, 0, 9, 0, 0, 0], "CA": [14.98, 229.17, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0]}}, "2026-05": {"HVRINS": {"USA": [61.01, 857.83, 0, 0, 0, 0, 0, 0, 0, 0, 15, 0, 0, 0], "CA": [0.24, 17.18, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "HEATINS": {"USA": [4.07, 31.85, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0], "CA": [3.0, 19.48, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]}, "BOOSTING": {"USA": [53.31, 843.66, 0, 0, 0, 0, 0, 0, 0, 0, 9, 0, 0, 0], "CA": [30.28, 265.26, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0]}}, "2026-06": {"HVRINS": {"USA": [54.26, 870.89, 0, 0, 0, 0, 0, 0, 0, 0, 11, 0, 0, 0]}, "BOOSTING": {"USA": [62.19, 862.0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 0, 0, 0], "CA": [21.44, 317.2, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0]}}, "2026-07": {"HVRINS": {"USA": [68.74, 949.49, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0, 0, 0]}, "BOOSTING": {"USA": [55.9, 841.85, 0, 0, 0, 0, 0, 0, 0, 0, 10, 0, 0, 0], "CA": [18.0, 333.45, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0]}}, "2026-08": {"HVRINS": {"USA": [51.94, 890.68, 0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 0, 0], "CA": [29.08, 512.06, 0, 0, 0, 0, 0, 0, 0, 0, 9, 0, 0, 0]}, "HEATINS": {"USA": [50.79, 386.13, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0]}, "BOOSTING": {"USA": [46.54, 799.05, 0, 0, 0, 0, 0, 0, 0, 0, 14, 0, 0, 0]}}, "2026-09": {"HVRINS": {"USA": [20.54, 347.85, 11.01, 2, 387.47, 536.4, 11, 2338.84, 17, 2108.59, 5, 241.83, 13.33, 12], "CA": [9.73, 267.53, 5.6, 2, 279.05, 481.82, 27.1, 2223.88, 26.69, 2242.68, 0, 140.85, 35.69, 33.71]}, "HEATINS": {"USA": [20.48, 184.68, 5.19, 1, 346.71, 776.39, 16, 2424.15, 12, 2194.4, 3, 188.68, 12.33, 8], "CA": [0, 0, 0, 0, 7, 25, 1, 101.5, 1, 100, 0, 9.5, 1, 1]}}};
 GOOGLE_CONV_BY_ACTION["2026-10"] = {"HVRINS": {"USA": [0, 0, 50.35, 13.17, 1540.69, 3558.77, 134.43, 14051.6, 164.83, 13185.44, 0, 1373.11, 187.69, 137.36], "CA": [0, 0, 18.15, 2.0, 718.45, 1372.44, 31.08, 7090.57, 67.4, 6766.69, 0, 496.79, 75.8, 72.63]}, "HEATINS": {"USA": [0, 0, 48.83, 8.83, 1070.11, 2671.44, 146.54, 11487.67, 145.02, 10321.98, 0, 1227.23, 155.85, 149.94], "CA": [0, 0, 18.86, 6.0, 834.45, 1529.76, 57.32, 7381.97, 58.75, 7057.02, 0, 597.86, 55.18, 55.87]}};
+GOOGLE_CONV_BY_ACTION["2026-11"] = {"HVRINS": {"USA": [0, 0, 44.67, 3.5, 863.42, 1284.35, 52.53, 7071.04, 71.03, 6592.02, 0, 647.67, 89.83, 83.58], "CA": [0, 0, 13.13, 1.0, 362.68, 758.38, 23.52, 3666.42, 41.07, 3585.94, 0, 330.31, 43.31, 39.26]}, "HEATINS": {"USA": [0, 0, 51.83, 3.5, 886.2, 2038.5, 94.29, 9441.08, 115.03, 8588.41, 0, 808.34, 108.48, 105.24], "CA": [0, 0, 22.49, 14.0, 529.56, 1198.79, 11.35, 5247.43, 27.33, 4908.03, 0, 353.77, 34.7, 25.69]}};
 function googleConvCard(m, key, market){
   const mo = Object.keys(DATA_BY_MONTH).find(k=>DATA_BY_MONTH[k]===DATA);
   const arr = mo && GOOGLE_CONV_BY_ACTION[mo] && GOOGLE_CONV_BY_ACTION[mo][key] && GOOGLE_CONV_BY_ACTION[mo][key][market];
@@ -5987,6 +6759,7 @@ const HOMEOWNERS_DATA = {
 
 Object.assign(HOMEOWNERS_DATA["2026-09"].meta, {reach:484366, frequency:1.38, cpm:2.02, linkClicks:777, linkCtr:0.12, costPerLinkClick:1.74, landingPageViews:360, postEngagement:3581});
 HOMEOWNERS_DATA["2026-10"] = {"meta": {"spend": 2093.77, "impressions": 978563, "clicksAll": 2002, "ctrAll": 0.205, "cpcAll": 1.05, "campaign": "2026_DBS_DBSBOOSTHOM_W36-49_META_GPU_AMERICAS_AWARE_KAZOO_NATIVE_EST-4710-HO-DS", "status": "Active", "reach": 686007, "frequency": 1.43, "cpm": 2.14, "linkClicks": 1326, "linkCtr": 0.14, "costPerLinkClick": 1.58, "landingPageViews": 651, "postEngagement": 10710}, "pinterest": {"campaign": "DBS Boosting - Homeowners", "status": "Active", "spend": 1324.09, "impressions": 111030, "clicks": 913, "ctr": 0.82, "cpc": 1.45, "cpm": 11.93, "outboundClicks": 875}, "youtube": {"campaign": "2026_DBS_DBSBOOSTHOM_W36-49_YOUTUBE_GPU_AMERICAS_AWARE_KAZOO_GOOGLEADS_EST-4710-HO-DS", "status": "Running", "spend": 1717.62, "impressions": 73185, "clicks": 112, "ctr": 0.15, "cpc": 15.34, "conversions": 11, "trueViewViews": 20929, "cpm": 23.47, "cpv": 0.08, "budgetTotal": 4358.98, "flight": "Sep 4, 2026 - Nov 30, 2026"}, "adobe": {"visits": 813, "newVisitsPct": 99, "uniqueVisitors": 806, "pvPerVisit": 0.0, "bounceRate": 92.62, "totalEngagePI": 15, "engagesPerVisit": 0.02, "lastTouch": [{"source": "Facebook/Instagram", "visits": 714, "newPct": 100, "uv": 712, "pv": 0, "bounce": 93.98, "engagePI": 9, "epv": 0.01}, {"source": "Pinterest", "visits": 99, "newPct": 95, "uv": 94, "pv": 0, "bounce": 82.83, "engagePI": 6, "epv": 0.06}], "engagePITotal": {"visits": 813, "video50": 14, "downloads": 0, "training": 0, "formSubmits": 0, "productSelection": 1, "marketingPermissions": 0, "myGrundfos": 0, "configs": 0, "totalEngage": 15, "epv": 0.02, "ecommerceLeads": 2}, "engagePIBySource": [{"source": "Facebook/Instagram", "visits": 714, "video50": 8, "downloads": 0, "training": 0, "formSubmits": 0, "productSelection": 1, "marketingPermissions": 0, "myGrundfos": 0, "configs": 0, "totalEngage": 9, "epv": 0.01, "ecommerceLeads": 2}, {"source": "Pinterest", "visits": 99, "video50": 6, "downloads": 0, "training": 0, "formSubmits": 0, "productSelection": 0, "marketingPermissions": 0, "myGrundfos": 0, "configs": 0, "totalEngage": 6, "epv": 0.06, "ecommerceLeads": 0}]}};
+HOMEOWNERS_DATA["2026-11"] = {"meta": {"spend": 1786.2, "impressions": 862079, "clicksAll": 1867, "ctrAll": 0.217, "cpcAll": 0.96, "campaign": "2026_DBS_DBSBOOSTHOM_W36-49_META_GPU_AMERICAS_AWARE_KAZOO_NATIVE_EST-4710-HO-DS", "status": "Completed", "reach": 539023, "frequency": 1.6, "cpm": 2.07, "linkClicks": 1152, "linkCtr": 0.13, "costPerLinkClick": 1.55, "landingPageViews": 521, "postEngagement": 5913}, "pinterest": {"campaign": "DBS Boosting - Homeowners", "status": "Completed", "spend": 1038.02, "impressions": 81489, "clicks": 589, "ctr": 0.72, "cpc": 1.76, "cpm": 12.74, "outboundClicks": 575}, "youtube": {"campaign": "2026_DBS_DBSBOOSTHOM_W36-49_YOUTUBE_GPU_AMERICAS_AWARE_KAZOO_GOOGLEADS_EST-4710-HO-DS", "status": "Completed", "spend": 1293.17, "impressions": 77293, "clicks": 33, "ctr": 0.04, "cpc": 39.19, "conversions": 16, "trueViewViews": 57354, "cpm": 16.73, "cpv": 0.02, "budgetTotal": 4358.98, "flight": "Sep 4, 2026 - Nov 30, 2026"}, "adobe": {"visits": 641, "newVisitsPct": 98, "uniqueVisitors": 630, "pvPerVisit": 0, "bounceRate": 89.08, "totalEngagePI": 9, "engagesPerVisit": 0.01, "lastTouch": [{"source": "Facebook/Instagram", "visits": 547, "newPct": 99, "uv": 545, "pv": 0, "bounce": 90.68, "engagePI": 6, "epv": 0.01}, {"source": "Pinterest", "visits": 86, "newPct": 91, "uv": 79, "pv": 0, "bounce": 79.07, "engagePI": 3, "epv": 0.03}, {"source": "Youtube", "visits": 8, "newPct": 75, "uv": 6, "pv": 0, "bounce": 87.5, "engagePI": 0, "epv": 0}], "engagePITotal": {"visits": 641, "video50": 8, "downloads": 1, "training": 0, "formSubmits": 0, "productSelection": 0, "marketingPermissions": 0, "myGrundfos": 0, "configs": 0, "totalEngage": 9, "epv": 0.01, "ecommerceLeads": 3}, "engagePIBySource": [{"source": "Facebook/Instagram", "visits": 547, "video50": 5, "downloads": 1, "training": 0, "formSubmits": 0, "productSelection": 0, "marketingPermissions": 0, "myGrundfos": 0, "configs": 0, "totalEngage": 6, "epv": 0.01, "ecommerceLeads": 3}, {"source": "Pinterest", "visits": 86, "video50": 3, "downloads": 0, "training": 0, "formSubmits": 0, "productSelection": 0, "marketingPermissions": 0, "myGrundfos": 0, "configs": 0, "totalEngage": 3, "epv": 0.03, "ecommerceLeads": 0}, {"source": "Youtube", "visits": 8, "video50": 0, "downloads": 0, "training": 0, "formSubmits": 0, "productSelection": 0, "marketingPermissions": 0, "myGrundfos": 0, "configs": 0, "totalEngage": 0, "epv": 0, "ecommerceLeads": 0}]}};
 
 let DATA;
 
@@ -6008,33 +6781,35 @@ const KPI_DATA = {
   },
   HVRINS: {
     USA: {
-      impressions:{est:7468628, actual:12198869}, webVisits:{est:26737, actual:56208}, someEngage:{est:511, actual:50},
-      budget:{budget:87179.49, spend:65892.86},
-      channels:[{name:"Google Ads", impr:118290, spend:9830.46},{name:"Meta", impr:6257990, spend:10412.20},{name:"RollWorks", impr:5325746, spend:43790.22},{name:"LinkedIn", impr:496843, spend:1859.98}]
+      impressions:{est:7468628, actual:12850161}, webVisits:{est:26737, actual:64846}, someEngage:{est:511, actual:67},
+      budget:{budget:87179.49, spend:72537.07},
+      trade:[{name:"ASHRAE — Full Page + E-newsletter", month:"November 2026", amount:9800},{name:"P&M — Full Edition Sponsorship", month:"August 2026", amount:4480}],
+      channels:[{name:"Google Ads", impr:134199, spend:10927.30},{name:"Meta", impr:6475225, spend:10999.98},{name:"RollWorks", impr:5743894, spend:48749.81},{name:"LinkedIn", impr:496843, spend:1859.98}]
     },
     CA: {
-      impressions:{est:2019331, actual:4776843}, webVisits:{est:7851, actual:18783}, someEngage:{est:218, actual:20},
-      budget:{budget:17435.90, spend:14798.85},
-      channels:[{name:"Google Ads", impr:38386, spend:2058.94},{name:"Meta", impr:3932777, spend:4511.60},{name:"RollWorks", impr:805680, spend:8228.31}]
+      impressions:{est:2019331, actual:4981798}, webVisits:{est:7851, actual:20537}, someEngage:{est:218, actual:20},
+      budget:{budget:17435.90, spend:17000.00},
+      channels:[{name:"Google Ads", impr:46090, spend:2502.30},{name:"Meta", impr:3969752, spend:4572.07},{name:"RollWorks", impr:965956, spend:9925.63}]
     }
   },
   HOMEOWNERS: {
     USA: {
-      impressions:{est:3024300, actual:1957053}, webVisits:{est:8370, actual:1349}, someEngage:{est:168, actual:21},
-      budget:{budget:12858.97, spend:8694.08},
-      channels:[{name:"Pinterest", impr:188845, spend:2182.26},{name:"YouTube", impr:120650, spend:3067.26},{name:"Meta", impr:1647558, spend:3444.56}]
+      impressions:{est:3024300, actual:2977914}, webVisits:{est:8370, actual:3589}, someEngage:{est:168, actual:196},
+      budget:{budget:12858.97, spend:12860.42},
+      channels:[{name:"Pinterest", impr:270334, spend:3269.23},{name:"YouTube", impr:197943, spend:4360.43},{name:"Meta", impr:2509637, spend:5230.76}]
     }
   },
   HEATINS: {
     USA: {
-      impressions:{est:5911585, actual:5740350}, webVisits:{est:30397, actual:34652}, someEngage:{est:444, actual:7},
-      budget:{budget:65384.62, spend:39380.79},
-      channels:[{name:"Google Ads", impr:118290, spend:5256.11},{name:"Meta", impr:1767680, spend:6137.94},{name:"RollWorks", impr:2939213, spend:26126.79},{name:"LinkedIn", impr:915167, spend:1859.95}]
+      impressions:{est:5911585, actual:6408225}, webVisits:{est:30397, actual:40035}, someEngage:{est:444, actual:7},
+      budget:{budget:65384.62, spend:47359.97},
+      trade:[{name:"ACHR — E-blast", month:"September 2026", amount:5850},{name:"PHCP — Full Spread", month:"September 2026", amount:3200}],
+      channels:[{name:"Google Ads", impr:63011, spend:6494.78},{name:"Meta", impr:2140461, spend:7385.37},{name:"RollWorks", impr:3289586, spend:31619.87},{name:"LinkedIn", impr:915167, spend:1859.95}]
     },
     CA: {
-      impressions:{est:1705402, actual:978318}, webVisits:{est:6702, actual:5111}, someEngage:{est:163, actual:16},
-      budget:{budget:15692.31, spend:8903.96},
-      channels:[{name:"Google Ads", impr:20121, spend:1305.94},{name:"Meta", impr:451502, spend:2014.20},{name:"RollWorks", impr:506695, spend:5583.82}]
+      impressions:{est:1705402, actual:1367491}, webVisits:{est:6702, actual:7831}, someEngage:{est:163, actual:17},
+      budget:{budget:15692.31, spend:12272.35},
+      channels:[{name:"Google Ads", impr:27153, spend:1880.15},{name:"Meta", impr:650871, spend:2804.69},{name:"RollWorks", impr:689467, spend:7587.51}]
     }
   }
 };
@@ -6042,7 +6817,7 @@ const KPI_DATA = {
 /* ==================== FULL-YEAR KPI FUNNEL OVERVIEW (from "Budget Worksheet - DBS", tab "KPIS '26", range P71:U82) ==================== */
 /* Static year-to-date snapshot across the whole DBS program — does not change with the month selector. */
 const FULL_YEAR_KPI_OVERVIEW = {
-  asOf: "Paid delivery through October 2026; Adobe-based actuals (Aware / Attract / Engage / Lead) as last updated in the Budget Worksheet (through August)",
+  asOf: "Team KPIs and budgets through November 2026; the full-year funnel (Aware / Attract / Engage / Lead) is as last updated in the Budget Worksheet (not yet refreshed for November)",
   funnel: [
     {stage:"AWARE", target:39904257, actual:43696419, paidDelivery:33371251, pctPaid:76.37},
     {stage:"ATTRACT", target:1118075, actual:728960, paidDelivery:157651, pctPaid:21.63,
@@ -6111,7 +6886,7 @@ const FLIGHT_DATA = {
 
 const COLORS = { meta: "#126AF3", adobe: "#D13B3B", roll: "#8A94A6", google: "#188038" };
 
-const META_CONV = {"2026-01": {"HEATINS": {"USA": {"conversions": 1, "conversionsDetail": {"Content downloads": 1}, "otherEventSegment": 0}, "CA": {"conversions": 2, "conversionsDetail": {"Content downloads": 2}, "otherEventSegment": 0}}}, "2026-02": {"HVRINS": {"USA": {"conversions": 8, "conversionsDetail": {"Content downloads": 7, "Buy-now / distributor clicks": 1}, "otherEventSegment": 0}, "CA": {"conversions": 9, "conversionsDetail": {"Content downloads": 9}, "otherEventSegment": 2}}, "HEATINS": {"USA": {"conversions": 18, "conversionsDetail": {"Content downloads": 17, "Marketing permission": 1}, "otherEventSegment": 0}, "CA": {"conversions": 2, "conversionsDetail": {"Content downloads": 1, "Buy-now / distributor clicks": 1}, "otherEventSegment": 0}}}, "2026-03": {"HVRINS": {"USA": {"conversions": 9, "conversionsDetail": {"Content downloads": 9}, "otherEventSegment": 0}, "CA": {"conversions": 8, "conversionsDetail": {"Content downloads": 8}, "otherEventSegment": 0}}, "HEATINS": {"USA": {"conversions": 11, "conversionsDetail": {"Content downloads": 7, "Buy-now / distributor clicks": 4}, "otherEventSegment": 1}}}, "2026-04": {"HVRINS": {"USA": {"conversions": 3, "conversionsDetail": {"Content downloads": 3}, "otherEventSegment": 0}}, "HEATINS": {"USA": {"conversions": 1, "conversionsDetail": {"Buy-now / distributor clicks": 1}, "otherEventSegment": 0}}, "BOOSTING": {"CA": {"conversions": 13, "conversionsDetail": {"Content downloads": 11, "eAcademy tasks completed": 2}, "otherEventSegment": 0}, "USA": {"conversions": 6, "conversionsDetail": {"Content downloads": 6}, "otherEventSegment": 0}}}, "2026-05": {"HVRINS": {"USA": {"conversions": 2, "conversionsDetail": {"Content downloads": 2}, "otherEventSegment": 0}}, "BOOSTING": {"CA": {"conversions": 4, "conversionsDetail": {"Content downloads": 4}, "otherEventSegment": 0}, "USA": {"conversions": 1, "conversionsDetail": {"Content downloads": 1}, "otherEventSegment": 0}}}, "2026-06": {"HVRINS": {"USA": {"conversions": 1, "conversionsDetail": {"Content downloads": 1}, "otherEventSegment": 0}}}, "2026-07": {"HVRINS": {"USA": {"conversions": 3, "conversionsDetail": {"Content downloads": 3}, "otherEventSegment": 0}}}, "2026-08": {"HVRINS": {"USA": {"conversions": 3, "conversionsDetail": {"Content downloads": 2, "Buy-now / distributor clicks": 1}, "otherEventSegment": 0}, "CA": {"conversions": 6, "conversionsDetail": {"Content downloads": 6}, "otherEventSegment": 1}}, "HEATINS": {"USA": {"conversions": 9, "conversionsDetail": {"Content downloads": 9}, "otherEventSegment": 1}}}, "2026-09": {"HOMEOWNERS": {"USA": {"conversions": 2, "conversionsDetail": {"Buy-now / distributor clicks": 2}, "otherEventSegment": 0}}, "HVRINS": {"CA": {"conversions": 7, "conversionsDetail": {"Content downloads": 7}, "otherEventSegment": 0}}, "HEATINS": {"USA": {"conversions": 6, "conversionsDetail": {"Content downloads": 6}, "otherEventSegment": 0}, "CA": {"conversions": 4, "conversionsDetail": {"Content downloads": 4}, "otherEventSegment": 0}}}, "2026-10": {"HOMEOWNERS": {"USA": {"conversions": 3, "conversionsDetail": {"Content downloads": 2, "Buy-now / distributor clicks": 1}, "otherEventSegment": 0}}, "HVRINS": {"USA": {"conversions": 1, "conversionsDetail": {"Content downloads": 1}, "otherEventSegment": 0}, "CA": {"conversions": 5, "conversionsDetail": {"Content downloads": 5}, "otherEventSegment": 1}}, "HEATINS": {"USA": {"conversions": 8, "conversionsDetail": {"Content downloads": 8}, "otherEventSegment": 74}, "CA": {"conversions": 11, "conversionsDetail": {"Content downloads": 11}, "otherEventSegment": 0}}}};
+const META_CONV = {"2026-01": {"HEATINS": {"USA": {"conversions": 1, "conversionsDetail": {"Content downloads": 1}, "otherEventSegment": 0}, "CA": {"conversions": 2, "conversionsDetail": {"Content downloads": 2}, "otherEventSegment": 0}}}, "2026-02": {"HVRINS": {"USA": {"conversions": 8, "conversionsDetail": {"Content downloads": 7, "Buy-now / distributor clicks": 1}, "otherEventSegment": 0}, "CA": {"conversions": 9, "conversionsDetail": {"Content downloads": 9}, "otherEventSegment": 2}}, "HEATINS": {"USA": {"conversions": 18, "conversionsDetail": {"Content downloads": 17, "Marketing permission": 1}, "otherEventSegment": 0}, "CA": {"conversions": 2, "conversionsDetail": {"Content downloads": 1, "Buy-now / distributor clicks": 1}, "otherEventSegment": 0}}}, "2026-03": {"HVRINS": {"USA": {"conversions": 9, "conversionsDetail": {"Content downloads": 9}, "otherEventSegment": 0}, "CA": {"conversions": 8, "conversionsDetail": {"Content downloads": 8}, "otherEventSegment": 0}}, "HEATINS": {"USA": {"conversions": 11, "conversionsDetail": {"Content downloads": 7, "Buy-now / distributor clicks": 4}, "otherEventSegment": 1}}}, "2026-04": {"HVRINS": {"USA": {"conversions": 3, "conversionsDetail": {"Content downloads": 3}, "otherEventSegment": 0}}, "HEATINS": {"USA": {"conversions": 1, "conversionsDetail": {"Buy-now / distributor clicks": 1}, "otherEventSegment": 0}}, "BOOSTING": {"CA": {"conversions": 13, "conversionsDetail": {"Content downloads": 11, "eAcademy tasks completed": 2}, "otherEventSegment": 0}, "USA": {"conversions": 6, "conversionsDetail": {"Content downloads": 6}, "otherEventSegment": 0}}}, "2026-05": {"HVRINS": {"USA": {"conversions": 2, "conversionsDetail": {"Content downloads": 2}, "otherEventSegment": 0}}, "BOOSTING": {"CA": {"conversions": 4, "conversionsDetail": {"Content downloads": 4}, "otherEventSegment": 0}, "USA": {"conversions": 1, "conversionsDetail": {"Content downloads": 1}, "otherEventSegment": 0}}}, "2026-06": {"HVRINS": {"USA": {"conversions": 1, "conversionsDetail": {"Content downloads": 1}, "otherEventSegment": 0}}}, "2026-07": {"HVRINS": {"USA": {"conversions": 3, "conversionsDetail": {"Content downloads": 3}, "otherEventSegment": 0}}}, "2026-08": {"HVRINS": {"USA": {"conversions": 3, "conversionsDetail": {"Content downloads": 2, "Buy-now / distributor clicks": 1}, "otherEventSegment": 0}, "CA": {"conversions": 6, "conversionsDetail": {"Content downloads": 6}, "otherEventSegment": 1}}, "HEATINS": {"USA": {"conversions": 9, "conversionsDetail": {"Content downloads": 9}, "otherEventSegment": 1}}}, "2026-09": {"HOMEOWNERS": {"USA": {"conversions": 2, "conversionsDetail": {"Buy-now / distributor clicks": 2}, "otherEventSegment": 0}}, "HVRINS": {"CA": {"conversions": 7, "conversionsDetail": {"Content downloads": 7}, "otherEventSegment": 0}}, "HEATINS": {"USA": {"conversions": 6, "conversionsDetail": {"Content downloads": 6}, "otherEventSegment": 0}, "CA": {"conversions": 4, "conversionsDetail": {"Content downloads": 4}, "otherEventSegment": 0}}}, "2026-10": {"HOMEOWNERS": {"USA": {"conversions": 3, "conversionsDetail": {"Content downloads": 2, "Buy-now / distributor clicks": 1}, "otherEventSegment": 0}}, "HVRINS": {"USA": {"conversions": 1, "conversionsDetail": {"Content downloads": 1}, "otherEventSegment": 0}, "CA": {"conversions": 5, "conversionsDetail": {"Content downloads": 5}, "otherEventSegment": 1}}, "HEATINS": {"USA": {"conversions": 8, "conversionsDetail": {"Content downloads": 8}, "otherEventSegment": 74}, "CA": {"conversions": 11, "conversionsDetail": {"Content downloads": 11}, "otherEventSegment": 0}}}, "2026-11": {"HOMEOWNERS": {"USA": {"conversions": 6, "conversionsDetail": {"Content downloads": 4, "Buy-now / distributor clicks": 2}, "otherEventSegment": 0}}, "HVRINS": {"USA": {"conversions": 2, "conversionsDetail": {"Content downloads": 2}, "otherEventSegment": 0}}, "HEATINS": {"USA": {"conversions": 7, "conversionsDetail": {"Content downloads": 7}, "otherEventSegment": 1}, "CA": {"conversions": 1, "conversionsDetail": {"Content downloads": 1}, "otherEventSegment": 0}}}};
 window.mergeMetaConv=function(){
   const RAN_KEYS=["BOOSTING","HVRINS","HEATINS"];
   Object.keys(DATA_BY_MONTH).forEach(mo=>{
@@ -6210,7 +6985,11 @@ function kpiProgressCard(label, est, actual, isCurrency){
 function renderKpiSection(key, market){
   const camp = KPI_DATA[key] && KPI_DATA[key][market];
   if(!camp) return "";
-  const b = camp.budget;
+  const tradeItems = camp.trade || [];
+  const tradeTotal = tradeItems.reduce((t,x)=>t+x.amount,0);
+  const b = {budget:camp.budget.budget, spend:camp.budget.spend + tradeTotal};
+  const tradeRows = tradeItems.map(x=>`<tr><td>Trade — ${x.name} (${x.month})</td><td>—</td><td>${fmtCurrency(x.amount)}</td></tr>`).join("");
+  const tradeNote = tradeItems.length ? `<div class="pending-note" style="font-style:normal;">ℹ️ Budget Spend includes ${fmtCurrency(tradeTotal)} of trade media (${tradeItems.map(x=>x.name+" "+fmtCurrency(x.amount)).join("; ")}) added on top of the tracker's platform spend of ${fmtCurrency(camp.budget.spend)}.</div>` : "";
   return `
     <div class="section-title">📅 KPI % Performance — Estimated vs. Actual<span class="source-tag internal">Internal Tracker</span></div>
     <div class="pending-note" style="font-style:normal;margin-bottom:14px;">📊 All figures below are <b>Year-to-Date (YTD)</b> — running totals from campaign launch through today — measured against the full-campaign estimate. They cover the whole campaign so far, not just ${PERIOD}.</div>
@@ -6223,9 +7002,10 @@ function renderKpiSection(key, market){
     <div class="table-section">
       <h3>Channel Delivery — Year-to-Date Totals<span class="source-tag internal">Internal Tracker</span></h3>
       <table class="data-table"><thead><tr><th>Channel</th><th>Impressions (YTD)</th><th>Spend (YTD)</th></tr></thead><tbody>
-        ${camp.channels.map(c=>`<tr><td>${c.name}</td><td>${fmtNum(c.impr)}</td><td>${fmtCurrency(c.spend)}</td></tr>`).join("")}
+        ${camp.channels.map(c=>`<tr><td>${c.name}</td><td>${fmtNum(c.impr)}</td><td>${fmtCurrency(c.spend)}</td></tr>`).join("")}${tradeRows}
       </tbody></table>
       <div class="pending-note" style="font-style:normal;">ℹ️ Pulled monthly from the "Budget Worksheet – DBS" tracker (tab: KPIS '26), maintained by Zach.</div>
+      ${tradeNote}
     </div>`;
 }
 
@@ -6548,7 +7328,7 @@ function renderMarket(key, market){
 
 
 /* Homeowners "Designing Spaces" plan — budgets (net of commission) and full-flight estimates (derived from September actual delivery rates). */
-const HOMEOWNER_SHEET = {asOf:"2026-10", webVisits:{est:8370, actual:1349}, someEngage:{est:168, actual:21}};
+const HOMEOWNER_SHEET = {asOf:"2026-11", webVisits:{est:8370, actual:3589}, someEngage:{est:168, actual:196}};
 const HOMEOWNER_PLAN = {
   pinterest:{label:"Pinterest", budget:3269.23, impressions:280443, clicks:2476},
   youtube:{label:"YouTube", budget:4358.97, impressions:153299, clicks:568, views:104530},
@@ -7037,7 +7817,7 @@ function buildSummary(){
       <h3>Auto-Generated Notes &amp; Caveats<span class="source-tag internal">Internal</span></h3>
       <ul style="padding-left:20px; font-size:13px; line-height:1.9; color:var(--text-primary);">
         ${dynamicNotes.join("\n        ")}
-        <li><b>RollWorks (AdRoll ABM)</b> data is pulled from the advertisable MQIH2GT23FAYXPRQCYQCDZ account, filtered to ${periodLabel}. Each RollWorks-active campaign/market shows combined Account Targeting + Website Retargeting totals, with a detail table breaking out the two campaign types. RollWorks and Meta are separate self-reported ad-platform UIs — figures are not expected to match Adobe (trusted source) or each other, since they measure different placements/audiences.</li>
+        <li><b>RollWorks (AdRoll ABM)</b> data is filtered to ${periodLabel}. Each RollWorks-active campaign/market shows combined Account Targeting + Website Retargeting totals, with a detail table breaking out the two campaign types. RollWorks and Meta are separate self-reported ad-platform UIs — figures are not expected to match Adobe (trusted source) or each other, since they measure different placements/audiences.</li>
         <li><b>Files Downloaded</b> and <b>Forms Submitted</b> show aggregate counts from Adobe's Engage PI breakdown; detailed, form/file-level breakdowns are pending upload from Zach and have a reserved placeholder on each campaign tab.</li>
         <li><b>Metric mapping</b>: "Website Visits/Clicks" compares Adobe Visits (trusted) against Meta Clicks (all) and Link Clicks (self-reported). "Engagements/Conversions" compares Adobe Total ENGAGE PI's (trusted) against Meta Post Engagements and Landing Page Views (self-reported). All other platform metrics are shown side-by-side without a direct mapping.</li>
         <li><b>Google Ads (PPC)</b> data is pulled directly from the Google Ads account (ocid 124373305), filtered to Search campaigns tagged DBS and to ${periodLabel}. Adobe doesn't track a distinct "Google Ads" source, so its "Google search" last-touch row (which blends paid + organic search) is used as the closest available proxy for the Adobe-side comparison.</li>
